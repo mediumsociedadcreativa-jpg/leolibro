@@ -20,7 +20,7 @@ const episodios = [
   },
   {
     nombre: "La cicatriz que nunca se dibujó",
-    audio: "audios/episodio-02.mp3",
+    audio: "audios/episodio-02.m4a",
     ilustraciones: [
       { segundo: 0, imagen: "imagenes/episodio-02-a.png" },
       { segundo: 10, imagen: "imagenes/episodio-02-b.svg" }
