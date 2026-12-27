@@ -1,0 +1,241 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: 'Outfit', sans-serif;
+  background: #fdf6ee; 
+  color: #5c3310;
+}
+h1, h2 {
+  font-family: 'Cormorant Garamond', serif;
+  line-height: 1.15;
+}
+h1 {
+  font-size: clamp(32px, 5vw, 50px);
+}
+h2 {
+  font-size: clamp(30px, 4.5vw, 44px);
+}
+section {
+  text-align: center;
+  padding: 40px 16px;
+}
+
+/* ===== MENÚ ===== */
+.menu {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 8px 16px;
+  background: #3a1c58;
+}
+.logo {
+  font-size: 24px;
+  font-weight: 600;
+  color: #c9a0f0;
+  text-decoration: none;
+}
+.logo.blanco {
+  color: #fff;
+}
+.enlaces {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+}
+.enlaces a {
+  color: #e8defa;
+  font-size: 13px;
+  text-decoration: none;
+}
+.enlaces .boton-contacto {
+  background: #d4a843;
+  color: #fff;
+  padding: 6px 30px;
+  letter-spacing: 1px;
+}
+
+/* ===== SECCIONES ===== */
+.reflexiones {
+  background: #fcfcfc; 
+}
+.cuentos {
+  background: #fdf6ee;
+}
+.libros {
+  background: #3a1c58;
+  color: #fff;
+}
+.titulo {
+  max-width: 480px;
+  margin: 0 auto 20px;
+  text-align: left;
+}
+.etiqueta {
+  font-size: 14px;
+  letter-spacing: 3px;
+}
+em {
+  color: #a87d22;
+}
+.frase {
+  margin-top: 24px;
+  font-size: 19px;
+  font-weight: 300;
+  line-height: 1.2;
+}
+
+/* ===== LIBRERO ===== */
+.librero {
+  max-width: 436px;
+  margin: 24px auto 0;
+}
+.tomos {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 5px;
+}
+.repisa {
+  height: 19px;
+  background: linear-gradient(#b07c48 0 5px, #96633c 5px);
+  box-shadow: 0 8px 18px rgba(0,0,0,.22);
+}
+
+/* Cada tomo */
+.tomo {
+  width: var(--w);
+  height: var(--h);
+  background: var(--c);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px 4px 0 0;
+  box-shadow: inset 4px 0 6px rgba(255,255,255,.12), inset -4px 0 6px rgba(0,0,0,.2);
+  color: #fff;
+  text-decoration: none;
+  transition: transform .2s;
+}
+.tomo span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1;
+  max-height: 90%;
+  overflow: hidden;
+  text-align: center;
+}
+
+/* Solo se mueve el tomo, la repisa se queda quieta */
+.tomo:hover, .tomo:focus-visible {
+  transform: translateY(-10px);
+}
+
+/* Detalles: rayitas en reflexiones, base oscura en los demás */
+.finos .tomo {
+  background: linear-gradient(transparent 17px, rgba(255,255,255,.35) 17px 18px, transparent 18px calc(100% - 16px), rgba(255,255,255,.35) calc(100% - 16px) calc(100% - 15px), transparent calc(100% - 15px)), var(--c);
+}
+.anchos .tomo {
+  border-bottom: 22px solid #25084f;
+}
+
+/* ===== CONTACTO ===== */
+.contacto {
+  padding: 60px 16px 110px;
+}
+.contacto h2 {
+  font-size: 38px;
+}
+.linea-dorada {
+  margin-top: 16px;
+  color: #a87d22;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+.contactame {
+  font: italic 700 46px 'Cormorant Garamond', serif;
+  color: #a87d22;
+}
+.linea-cafe {
+  letter-spacing: 3px;
+}
+form {
+  display: flex;
+  max-width: 522px;
+  margin: 40px auto 0;
+}
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 18px;
+  border: 1px solid #e6cf98;
+  font: inherit;
+  font-size: 13px;
+}
+button {
+  background: #d4a843;
+  color: #fff;
+  border: 0;
+  padding: 12px 36px;
+  letter-spacing: 4px;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+#aviso {
+  margin-top: 12px;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+
+footer {
+  background: #3a1c58;
+  color: #cbbbe0;
+  text-align: center;
+  padding: 30px 16px 30px;
+}
+.firma {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 35px;
+}
+.firma p {
+  font-size: 13px;
+  letter-spacing: 1px;
+  margin-top: 8px;
+}
+.firma img {
+  width: 93px;
+  height: 93px;
+  border-radius: 50%;
+  border: 2px solid #d4a843;
+  object-fit: cover;
+}
+footer small {
+  display: block;
+  margin-top: 10px;
+  font-size: 11px;
+  opacity: .7;
+}
+footer small a {
+  color: #b9a6ff;
+}
+
+
