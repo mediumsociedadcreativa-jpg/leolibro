@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- CAMBIAR en cada libro: nombre en la pestaña del navegador -->
+  <title>Ola de cicatrices - Mott</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,700&family=Outfit:wght@300;400;600&display=swap">
+  <!-- Diseño general del sitio (menú y pie) -->
+  <link rel="stylesheet" href="../../css/estilos.css">
+  <!-- Diseño de la página del libro -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Estrellas valorización -->
+ <link rel="stylesheet" href="estrellas.css">
+</head>
+<body>
+
+  <!-- ===== MENÚ (igual al de la página principal) ===== -->
+  <nav class="menu">
+    <div><a class="logo blanco" href="../../sobre-mi.html">Soy</a> <a class="logo" href="../../index.html">Mott</a></div>
+    <div class="enlaces">
+      <a href="../../index.html#reflexiones">Reflexiones</a>
+      <a href="../../index.html#cuentos">Cuentos y Fábulas</a>
+      <a href="../../index.html#libros">Libros</a>
+      <a class="boton-contacto" href="../../index.html#contacto">CONTACTO</a>
+    </div>
+  </nav>
+
+  <main class="libro">
+
+    <!-- ===== TÍTULO: CAMBIAR en cada libro ===== -->
+    <header class="encabezado">
+      <h1><a href="index.html">Ola de cicatrices</a></h1>
+      <p>Una mirada diferente hacia la vida</p>
+    </header>
+
+    <div class="columnas">
+
+      <!-- ===== COLUMNA IZQUIERDA: ilustración ===== -->
+      <div>
+        <img id="ilustracion" src="" alt="Ilustración del episodio">
+      </div>
+
+      <!-- ===== COLUMNA DERECHA ===== -->
+      <div>
+        <h2 id="titulo-episodio"></h2>
+
+        <!-- Reproductor con las dos líneas de texto -->
+        <div class="reproductor">
+          <div id="lineas"></div>
+          <audio id="audio" controls preload="metadata"></audio>
+        </div>
+
+        <!-- Pestañas -->
+        <div class="pestanas">
+          <button type="button" class="activa" data-panel="episodios">Episodios</button>
+          <button type="button" data-panel="resenas">Reseñas</button>
+        </div>
+
+        <!-- La lista se llena sola desde script.js -->
+        <div class="panel" id="episodios"></div>
+
+        <div class="panel" id="resenas" hidden>
+          <p>Próximamente.</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ===== PIE (igual al de la página principal) ===== -->
+
+<footer class="pie-libro">
+  <!-- CAMBIAR en cada libro: nombre del autor -->
+  <div class="autor">
+    <p>MOTT</p>
+    <p>una persona</p>
+    <p>que escribe</p>
+  </div>
+
+  <div class="pie-derecha">
+    <categoria>
+      <p> | Libros | ◦ Espiritualidad ◦ Historias reales </p>    
+    </categoria>
+
+    <div class="enlaces">
+      <a href="../../sobre-mi.html">Sobre mí ▫️</a>
+      <a href="../../index.html#reflexiones">Reflexiones ▫️</a>
+      <a href="../../index.html#cuentos">Cuentos y Fábulas ▫️</a>
+      <a href="../../index.html#libros">Libros ▫️</a>
+      <a href="../../index.html#contacto">Contacto</a>
+    </div>
+
+    <small>
+      © 2026 Mott. Todos los derechos reservados · Diseño de
+      <a href="http://mediumestudio.xyz">Medium Estudio</a>
+    </small>
+  </div>
+
+</footer>
+
+  <script src="script.js"></script>
+<script src="estrellas.js"></script>
+</body>
+</html>

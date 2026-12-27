@@ -1,0 +1,63 @@
+/* ===== ESTRELLAS ===== */
+#votar,
+#gracias {
+  max-width: 360px;
+  margin: 16px auto 0;
+  text-align: center;
+}
+
+#estrellas button {
+  background: none;
+  color: #ccc;
+  padding: 4px;
+  font-size: 32px;
+  letter-spacing: 0;
+}
+
+#estrellas button.marcada {
+  color: #d4a843;
+}
+
+/* Pregunta, estrellas y botón: uno debajo del otro */
+#votar {
+  display: block;
+}
+
+#votar[hidden] {
+  display: none;
+}
+
+#votar p {
+  white-space: nowrap;
+  font-size: 16px;
+}
+
+#votar [type="submit"] {
+  margin-top: 8px;
+  letter-spacing: 1px;
+}
+
+#votar [type="submit"]:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* Títulos de episodio en dos líneas */
+#titulo-episodio,
+#episodios button {
+  white-space: pre-line;
+}
+
+#resenas table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#resenas td {
+  padding: 10px 4px;
+  border-bottom: 1px dotted #999;
+}
+
+#resenas td:last-child {
+  text-align: right;
+}
