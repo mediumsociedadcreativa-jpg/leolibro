@@ -105,7 +105,7 @@ function partir(texto) {
   const partes = [""];
   texto.split(/\s+/).filter(Boolean).forEach(palabra => {
     const ultima = partes[partes.length - 1];
-    if (ultima && (ultima + " " + palabra).length > 100) {
+    if (ultima && (ultima + " " + palabra).length > 85) {
       partes.push(palabra);
     } else {
       partes[partes.length - 1] = (ultima + " " + palabra).trim();
